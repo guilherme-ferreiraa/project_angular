@@ -1,0 +1,11 @@
+<p>exemplo6 funciona!</p>
+
+<ul>
+    @for (item of frutas; track $index) {
+        <li (click)="selecionada = item" style="cursor: pointer;">{{item}}</li>
+    }
+</ul>
+
+@if (selecionada) {
+    <p>Voce escolheu {{selecionada}}</p>
+}
